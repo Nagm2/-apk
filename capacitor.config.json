@@ -1,0 +1,14 @@
+{
+  "appId": "com.mijhari.microscope",
+  "appName": "مجهري",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": false
+  },
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}
